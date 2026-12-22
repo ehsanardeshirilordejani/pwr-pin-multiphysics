@@ -1,0 +1,6 @@
+method,converged,iterations,wall_time_s,k_eff,axial_offset_pct,ppf_axial,max_T_CL_K,max_T_clad_out_K,final_power_res,final_dT_max_K
+Picard (omega=1.0),False,35,28.460,1.0091007,-59.2642,2.17059,2252.5812,625.7312,9.482e-01,1.567e+03
+Picard (omega=0.6),True,23,18.454,1.0022176,-8.6483,1.43335,1671.3301,614.9180,6.448e-08,1.177e-04
+Picard (omega=0.5),True,16,12.420,1.0022176,-8.6483,1.43335,1671.3301,614.9180,9.615e-08,1.828e-04
+Aitken Delta^2,True,11,9.046,1.0022176,-8.6483,1.43335,1671.3302,614.9180,9.404e-08,1.569e-04
+Anderson AA(m=3),True,8,6.239,1.0022176,-8.6483,1.43335,1671.3301,614.9180,1.378e-08,2.296e-04
