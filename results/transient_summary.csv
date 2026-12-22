@@ -1,0 +1,4 @@
+scenario,steps,wall_time_s,P_rel_min,P_rel_max,P_rel_end,T_CL_init_K,T_CL_max_K,T_CL_end_K,T_clad_out_max_K,T_coolant_out_max_K,AO_init_pct,AO_end_pct,bulk_subcooled
+Null_Transient,50,0.299,1.000000,1.000000,1.000000,1670.023,1670.023,1670.023,614.376,602.319,-8.678,-8.678,True
+RIA_0.80dollar_ATWS,180,10.182,1.000000,3.864190,1.226142,1670.023,2007.819,2007.819,625.740,610.632,-8.678,-11.194,True
+Partial_LOFA_62pct_ATWS,100,7.234,0.901659,1.000000,0.901659,1670.023,1670.023,1591.102,626.123,612.176,-8.678,-13.179,True
