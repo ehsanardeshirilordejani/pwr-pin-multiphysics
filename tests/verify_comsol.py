@@ -67,7 +67,7 @@ def main():
             baseline_metrics = (m_cl, m_fs, m_co)
 
         print(f"\n[{label}]")
-        for pname, m in [("T_CL", m_cl), ("T_f,s", m_fs), ("T_c,o", m_co)]:
+        for pname, m in [("T_CL", m_cl), ("T_fuel_surf", m_fs), ("T_clad_out", m_co)]:
             print(
                 f"  {pname:5s} | Peak Py={m['py_peak']:7.2f} K, COMSOL={m['comsol_peak']:7.2f} K | "
                 f"Max|dT|={m['max_abs_k']:6.3f} K | RMSE={m['rmse_k']:5.3f} K | "
